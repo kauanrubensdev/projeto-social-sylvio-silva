@@ -3,6 +3,104 @@ export interface NavItem {
   href: string;
 }
 
+export interface ValueItem {
+  id: string;
+  title: string;
+  description: string;
+  iconName: "users" | "shield-check" | "heart-handshake" | "sparkles" | "flame" | "home";
+}
+
+export interface TeamMember {
+  id: string;
+  name: string;
+  role: string;
+  bio: string;
+  isPlaceholder?: boolean;
+  photoLabel: string;
+}
+
+export interface MissionHistoryData {
+  eyebrow: string;
+  title: string;
+  location: string;
+  lead: string;
+  pillars: {
+    title: string;
+    description: string;
+  }[];
+  historyBlock: {
+    badge: string;
+    title: string;
+    description: string;
+    statusNote: string;
+  };
+}
+
+export interface BeyondMatData {
+  eyebrow: string;
+  title: string;
+  subtitle: string;
+  closingStatement: string;
+  values: ValueItem[];
+}
+
+export interface TeamData {
+  eyebrow: string;
+  title: string;
+  subtitle: string;
+  members: TeamMember[];
+}
+
+export interface AchievementPillar {
+  id: string;
+  title: string;
+  description: string;
+  iconName: "trophy" | "shield-check" | "award" | "users";
+}
+
+export interface AchievementMilestoneSlot {
+  id: string;
+  tag: string;
+  title: string;
+  description: string;
+}
+
+export interface AchievementsData {
+  eyebrow: string;
+  title: string;
+  subtitle: string;
+  pillars: AchievementPillar[];
+  recordsHeader: {
+    badge: string;
+    title: string;
+    description: string;
+  };
+  milestoneSlots: AchievementMilestoneSlot[];
+}
+
+export type GalleryCategoryId = "treinamentos" | "nossa-equipe" | "competicoes-conquistas";
+
+export interface GalleryItem {
+  id: string;
+  title: string;
+  caption: string;
+  aspectLabel: string;
+}
+
+export interface GalleryCategory {
+  id: GalleryCategoryId;
+  label: string;
+  description: string;
+  items: GalleryItem[];
+}
+
+export interface GalleryData {
+  eyebrow: string;
+  title: string;
+  subtitle: string;
+  categories: GalleryCategory[];
+}
+
 export interface SiteConfig {
   name: string;
   shortName: string;
@@ -13,4 +111,9 @@ export interface SiteConfig {
   navItems: NavItem[];
   ctaLabel: string;
   ctaHref: string;
+  missionHistory: MissionHistoryData;
+  beyondMat: BeyondMatData;
+  team: TeamData;
+  achievements: AchievementsData;
+  gallery: GalleryData;
 }

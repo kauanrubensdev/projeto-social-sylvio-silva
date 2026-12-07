@@ -10,7 +10,7 @@ export function HeroSection() {
   return (
     <section
       id="inicio"
-      className="relative isolate flex min-h-[calc(100svh-4.5rem)] items-center overflow-hidden bg-zinc-950 py-10 sm:min-h-[calc(100svh-5rem)] sm:py-16 lg:py-24"
+      className="relative isolate flex min-h-[calc(100svh-4.5rem)] scroll-mt-20 items-center overflow-hidden bg-zinc-950 py-10 sm:min-h-[calc(100svh-5rem)] sm:py-16 lg:py-24"
     >
       {/* Atmospheric background lighting & subtle tatame grid */}
       <div
@@ -57,7 +57,7 @@ export function HeroSection() {
 
           <div className="mt-7 flex w-full flex-col gap-3 sm:mt-9 sm:w-auto sm:flex-row sm:flex-wrap sm:items-center sm:gap-4">
             <Link
-              href="#sobre"
+              href="#projeto"
               className="group inline-flex min-h-[48px] w-full items-center justify-center gap-2.5 rounded-md bg-yellow-400 px-6 py-3.5 text-sm font-bold tracking-wider text-zinc-950 uppercase shadow-lg shadow-yellow-400/15 transition-all hover:bg-yellow-300 focus:ring-2 focus:ring-yellow-400 focus:ring-offset-2 focus:ring-offset-zinc-950 focus:outline-none sm:w-auto"
             >
               <span>Conheça Nosso Projeto</span>

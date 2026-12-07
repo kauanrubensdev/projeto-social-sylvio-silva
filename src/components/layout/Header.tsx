@@ -35,14 +35,14 @@ export function Header() {
         {/* Desktop Navigation */}
         <nav
           aria-label="Navegação principal"
-          className="hidden items-center gap-6 lg:gap-8 md:flex"
+          className="hidden items-center gap-4 lg:gap-7 md:flex"
         >
-          <ul className="flex items-center gap-5 lg:gap-7">
+          <ul className="flex items-center gap-4 lg:gap-6">
             {siteConfig.navItems.map((item) => (
               <li key={item.href}>
                 <Link
                   href={item.href}
-                  className="text-sm font-medium tracking-wide whitespace-nowrap text-zinc-300 transition-colors hover:text-yellow-400 focus:text-yellow-400 focus:outline-none"
+                  className="text-xs font-medium tracking-wide whitespace-nowrap text-zinc-300 transition-colors hover:text-yellow-400 focus:text-yellow-400 focus:outline-none lg:text-sm"
                 >
                   {item.label}
                 </Link>
