@@ -18,6 +18,10 @@ export const metadata: Metadata = {
   title: "Projeto Social Sylvio Silva | Brazilian Jiu-Jitsu",
   description:
     "UM TIME. UMA FAMÍLIA. Para muitos, o chão é o fim. Para nós, é só o começo. Projeto Social Sylvio Silva Brazilian Jiu-Jitsu.",
+  icons: {
+    icon: "/images/logo-sylvio-silva.png",
+    apple: "/images/logo-sylvio-silva.png",
+  },
 };
 
 export default function RootLayout({

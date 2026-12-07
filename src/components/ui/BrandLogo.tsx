@@ -1,5 +1,5 @@
+import Image from "next/image";
 import Link from "next/link";
-import { ImageIcon } from "lucide-react";
 import { siteConfig } from "@/data/site";
 
 interface BrandLogoProps {
@@ -7,8 +7,7 @@ interface BrandLogoProps {
 }
 
 /**
- * Official logo placeholder for Projeto Social Sylvio Silva.
- * Replace the reserved slot with the official logo file once provided in /public.
+ * Official circular brand logo and wordmark for Projeto Social Sylvio Silva.
  */
 export function BrandLogo({ className = "" }: BrandLogoProps) {
   return (
@@ -17,15 +16,15 @@ export function BrandLogo({ className = "" }: BrandLogoProps) {
       className={`group inline-flex min-w-0 items-center gap-2.5 focus:outline-none sm:gap-3 ${className}`}
       aria-label={`${siteConfig.name} — Ir para o início`}
     >
-      <span
-        className="flex h-10 w-10 shrink-0 flex-col items-center justify-center rounded-lg border border-dashed border-yellow-400/50 bg-zinc-900/90 text-yellow-400 transition-colors group-hover:border-yellow-400 sm:h-11 sm:w-11"
-        title="Espaço reservado para a logo oficial"
-      >
-        <ImageIcon className="h-4 w-4 sm:h-4.5 sm:w-4.5" aria-hidden="true" />
-        <span className="mt-0.5 text-[7px] font-bold tracking-wider uppercase">
-          Logo
-        </span>
-      </span>
+      <Image
+        src="/images/logo-sylvio-silva.png"
+        alt="Logo Projeto Social Sylvio Silva Brazilian Jiu-Jitsu"
+        width={48}
+        height={48}
+        priority
+        unoptimized
+        className="h-11 w-11 shrink-0 rounded-full object-contain transition-transform duration-200 group-hover:scale-105 sm:h-12 sm:w-12"
+      />
 
       <span className="flex min-w-0 flex-col leading-none">
         <span className="font-display truncate text-base font-extrabold tracking-wider text-white uppercase sm:text-xl">

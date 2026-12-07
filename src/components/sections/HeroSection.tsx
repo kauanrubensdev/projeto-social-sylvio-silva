@@ -138,18 +138,13 @@ export function HeroSection() {
 
               {/* Bottom editorial caption bar */}
               <div className="absolute inset-x-0 bottom-0 border-t border-yellow-400/20 bg-zinc-950/85 px-5 py-4 backdrop-blur-sm">
-                <div className="flex items-center justify-between gap-4">
-                  <div>
-                    <p className="text-xs font-bold tracking-widest text-yellow-400 uppercase">
-                      Brazilian Jiu-Jitsu
-                    </p>
-                    <p className="mt-0.5 text-xs text-zinc-400">
-                      Disciplina • Respeito • Superação
-                    </p>
-                  </div>
-                  <div className="flex h-8 w-8 items-center justify-center rounded border border-yellow-400/30 bg-yellow-400/10 text-xs font-extrabold text-yellow-400">
-                    SS
-                  </div>
+                <div>
+                  <p className="text-xs font-bold tracking-widest text-yellow-400 uppercase">
+                    Brazilian Jiu-Jitsu
+                  </p>
+                  <p className="mt-0.5 text-xs text-zinc-400">
+                    Disciplina • Respeito • Superação
+                  </p>
                 </div>
               </div>
             </div>
