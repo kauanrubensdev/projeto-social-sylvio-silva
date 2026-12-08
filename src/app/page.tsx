@@ -1,10 +1,13 @@
 import { Header } from "@/components/layout/Header";
+import { Footer } from "@/components/layout/Footer";
 import { HeroSection } from "@/components/sections/HeroSection";
 import { MissionHistorySection } from "@/components/sections/MissionHistorySection";
 import { BeyondMatSection } from "@/components/sections/BeyondMatSection";
 import { TeamSection } from "@/components/sections/TeamSection";
 import { AchievementsSection } from "@/components/sections/AchievementsSection";
 import { GallerySection } from "@/components/sections/GallerySection";
+import { SupportSection } from "@/components/sections/SupportSection";
+import { ContactSection } from "@/components/sections/ContactSection";
 
 export default function Home() {
   return (
@@ -17,7 +20,10 @@ export default function Home() {
         <TeamSection />
         <AchievementsSection />
         <GallerySection />
+        <SupportSection />
+        <ContactSection />
       </main>
+      <Footer />
     </div>
   );
 }

@@ -46,7 +46,7 @@ export function GallerySection() {
           <div
             role="tablist"
             aria-label="Categorias da galeria de fotos"
-            className="flex flex-wrap gap-2 rounded-xl border border-zinc-800 bg-zinc-900/70 p-1.5"
+            className="flex flex-wrap gap-2 rounded-xl border border-zinc-800 bg-zinc-900/70 p-1.5 md:shrink-0 md:flex-nowrap"
           >
             {gallery.categories.map((category) => {
               const isSelected = category.id === activeCategory.id;
@@ -60,11 +60,9 @@ export function GallerySection() {
                   aria-selected={isSelected}
                   aria-controls={`panel-${category.id}`}
                   onClick={() => setActiveCategoryId(category.id)}
-                  className={`min-h-[40px] rounded-lg px-4 py-2 text-xs font-bold tracking-wider uppercase transition-all focus:ring-2 focus:ring-yellow-400 focus:outline-none sm:text-sm ${
-                    isSelected
-                      ? "bg-yellow-400 text-zinc-950 shadow-sm"
-                      : "text-zinc-300 hover:bg-zinc-800/80 hover:text-yellow-400"
-                  }`}
+                        ? "bg-yellow-400 text-zinc-950 shadow-sm"
+                        : "text-zinc-300 hover:bg-zinc-800/80 hover:text-yellow-400"
+                      }`}
                 >
                   {category.label}
                 </button>
@@ -77,7 +75,7 @@ export function GallerySection() {
         <div
           role="tabpanel"
           id={`panel-${activeCategory.id}`}
-          aria-labelledby={`tab-${activeCategory.id}`}
+          aria-labelledby={`tab - ${ activeCategory.id } `}
           className="mt-8 sm:mt-10"
         >
           <p className="mb-6 border-l-2 border-yellow-400 pl-4 text-sm text-zinc-300 sm:text-base">
@@ -93,57 +91,57 @@ export function GallerySection() {
                 {/* Editorial Photo Placeholder Frame */}
                 <div
                   role="img"
-                  aria-label={`${item.title} — ${item.aspectLabel}`}
-                  className="relative aspect-[4/3] w-full overflow-hidden border-b border-zinc-800 bg-zinc-950"
+                  aria-label={`${ item.title } — ${item.aspectLabel}`}
+            className="relative aspect-[4/3] w-full overflow-hidden border-b border-zinc-800 bg-zinc-950"
                 >
-                  <div
-                    aria-hidden="true"
-                    className="absolute inset-0 bg-[radial-gradient(circle_at_30%_20%,rgba(250,204,21,0.14),transparent_60%),linear-gradient(160deg,#18181b_0%,#09090b_70%)]"
-                  />
-                  <div
-                    aria-hidden="true"
-                    className="absolute inset-0 opacity-15"
-                    style={{
-                      backgroundImage:
-                        "repeating-linear-gradient(45deg, rgba(250,204,21,0.12) 0px, rgba(250,204,21,0.12) 1px, transparent 1px, transparent 22px)",
-                    }}
-                  />
+            <div
+              aria-hidden="true"
+              className="absolute inset-0 bg-[radial-gradient(circle_at_30%_20%,rgba(250,204,21,0.14),transparent_60%),linear-gradient(160deg,#18181b_0%,#09090b_70%)]"
+            />
+            <div
+              aria-hidden="true"
+              className="absolute inset-0 opacity-15"
+              style={{
+                backgroundImage:
+                  "repeating-linear-gradient(45deg, rgba(250,204,21,0.12) 0px, rgba(250,204,21,0.12) 1px, transparent 1px, transparent 22px)",
+              }}
+            />
 
-                  {/* Corner accent brackets */}
-                  <span
-                    aria-hidden="true"
-                    className="absolute top-3 left-3 h-4 w-4 border-t-2 border-l-2 border-yellow-400/60"
-                  />
-                  <span
-                    aria-hidden="true"
-                    className="absolute right-3 bottom-3 h-4 w-4 border-r-2 border-b-2 border-yellow-400/60"
-                  />
+            {/* Corner accent brackets */}
+            <span
+              aria-hidden="true"
+              className="absolute top-3 left-3 h-4 w-4 border-t-2 border-l-2 border-yellow-400/60"
+            />
+            <span
+              aria-hidden="true"
+              className="absolute right-3 bottom-3 h-4 w-4 border-r-2 border-b-2 border-yellow-400/60"
+            />
 
-                  <div className="relative flex h-full flex-col items-center justify-center p-6 text-center">
-                    <div className="flex h-12 w-12 items-center justify-center rounded-full border border-yellow-400/35 bg-zinc-900/90 text-yellow-400 transition-transform duration-200 group-hover:scale-105">
-                      <Camera className="h-5 w-5" aria-hidden="true" />
-                    </div>
+            <div className="relative flex h-full flex-col items-center justify-center p-6 text-center">
+              <div className="flex h-12 w-12 items-center justify-center rounded-full border border-yellow-400/35 bg-zinc-900/90 text-yellow-400 transition-transform duration-200 group-hover:scale-105">
+                <Camera className="h-5 w-5" aria-hidden="true" />
+              </div>
 
-                    <span className="mt-3 inline-flex items-center gap-1.5 rounded-full border border-yellow-400/20 bg-zinc-950/80 px-3 py-1 text-[10px] font-semibold tracking-widest text-yellow-300 uppercase">
-                      {item.aspectLabel}
-                    </span>
-                  </div>
-                </div>
-
-                {/* Caption */}
-                <div className="flex flex-1 flex-col p-5">
-                  <h3 className="font-display text-xl font-bold tracking-wide text-white uppercase">
-                    {item.title}
-                  </h3>
-                  <p className="mt-2 text-sm leading-relaxed text-zinc-400">
-                    {item.caption}
-                  </p>
-                </div>
-              </article>
-            ))}
+              <span className="mt-3 inline-flex items-center gap-1.5 rounded-full border border-yellow-400/20 bg-zinc-950/80 px-3 py-1 text-[10px] font-semibold tracking-widest text-yellow-300 uppercase">
+                {item.aspectLabel}
+              </span>
+            </div>
           </div>
-        </div>
+
+          {/* Caption */}
+          <div className="flex flex-1 flex-col p-5">
+            <h3 className="font-display text-xl font-bold tracking-wide text-white uppercase">
+              {item.title}
+            </h3>
+            <p className="mt-2 text-sm leading-relaxed text-zinc-400">
+              {item.caption}
+            </p>
+          </div>
+        </article>
+            ))}
       </div>
-    </section>
+    </div>
+      </div >
+    </section >
   );
 }

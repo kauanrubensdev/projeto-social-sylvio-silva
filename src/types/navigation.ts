@@ -101,6 +101,70 @@ export interface GalleryData {
   categories: GalleryCategory[];
 }
 
+export interface SupportWayItem {
+  id: string;
+  title: string;
+  description: string;
+  iconName: "heart-handshake" | "shirt" | "building-2" | "hand-helping";
+}
+
+export interface SupportData {
+  eyebrow: string;
+  title: string;
+  subtitle: string;
+  familiesCard: {
+    badge: string;
+    title: string;
+    description: string;
+    notice: string;
+    ctaLabel: string;
+    whatsappHref: string;
+  };
+  supportersCard: {
+    badge: string;
+    title: string;
+    description: string;
+    ways: SupportWayItem[];
+    ctaLabel: string;
+    whatsappHref: string;
+  };
+}
+
+export interface ContactData {
+  eyebrow: string;
+  title: string;
+  subtitle: string;
+  whatsapp: {
+    label: string;
+    display: string;
+    href: string;
+    note: string;
+  };
+  email: {
+    label: string;
+    display: string;
+    href: string;
+  };
+  instagram: {
+    label: string;
+    handle: string;
+    href: string;
+  };
+  address: {
+    label: string;
+    street: string;
+    neighborhoodCity: string;
+    mapsLabel: string;
+    mapsHref: string;
+  };
+}
+
+export interface FooterData {
+  institutionalLine: string;
+  cnpj: string;
+  quickLinks: NavItem[];
+}
+
 export interface SiteConfig {
   name: string;
   shortName: string;
@@ -116,4 +180,7 @@ export interface SiteConfig {
   team: TeamData;
   achievements: AchievementsData;
   gallery: GalleryData;
+  support: SupportData;
+  contact: ContactData;
+  footer: FooterData;
 }

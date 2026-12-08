@@ -1,5 +1,7 @@
 import type { SiteConfig } from "@/types/navigation";
 
+const WHATSAPP_BASE = "https://wa.me/5531988546374";
+
 export const siteConfig: SiteConfig = {
   name: "Projeto Social Sylvio Silva",
   shortName: "Sylvio Silva",
@@ -17,7 +19,7 @@ export const siteConfig: SiteConfig = {
     { label: "Contato", href: "#contato" },
   ],
   ctaLabel: "Apoiar o Projeto",
-  ctaHref: "#contato",
+  ctaHref: "#apoiar",
   missionHistory: {
     eyebrow: "Nossa Missão e História",
     title: "Inclusão, acolhimento e formação humana pelo Jiu-Jitsu.",
@@ -276,6 +278,109 @@ export const siteConfig: SiteConfig = {
           },
         ],
       },
+    ],
+  },
+  support: {
+    eyebrow: "Inscrições e Apoio",
+    title: "Faça parte dessa família.",
+    subtitle:
+      "Seja matriculando crianças e adolescentes ou fortalecendo o projeto por meio de apoio, patrocínio e voluntariado, você ajuda a transformar vidas pelo Jiu-Jitsu.",
+    familiesCard: {
+      badge: "Para Famílias • Inscrições",
+      title: "Matricule seu filho ou filha no tatame.",
+      description:
+        "O Projeto Social Sylvio Silva acolhe crianças e adolescentes em Santa Luzia/MG em um ambiente seguro, disciplinado e acolhedor, com acompanhamento próximo da equipe.",
+      notice:
+        "As aulas funcionam mediante contribuição. Informações sobre horários, turmas disponíveis e condições de contribuição são passadas diretamente pelo WhatsApp.",
+      ctaLabel: "Falar sobre matrícula no WhatsApp",
+      whatsappHref: `${WHATSAPP_BASE}?text=${encodeURIComponent(
+        "Olá! Gostaria de saber mais informações sobre matrícula, turmas, horários e contribuição para participar do Projeto Social Sylvio Silva."
+      )}`,
+    },
+    supportersCard: {
+      badge: "Para Apoiadores, Empresas e Voluntários",
+      title: "Fortaleça o futuro dos nossos alunos.",
+      description:
+        "Cada gesto de apoio ajuda a manter o tatame ativo, ampliar oportunidades e oferecer estrutura digna para quem treina com a gente.",
+      ways: [
+        {
+          id: "doacoes-financeiras",
+          title: "Doações Financeiras",
+          description:
+            "Contribuições que auxiliam na manutenção das atividades, estrutura do espaço e ações do projeto.",
+          iconName: "heart-handshake",
+        },
+        {
+          id: "kimonos-equipamentos",
+          title: "Kimonos, Materiais e Equipamentos",
+          description:
+            "Doação de kimonos, faixas, tatames e itens de treino para apoiar os alunos no dia a dia.",
+          iconName: "shirt",
+        },
+        {
+          id: "patrocinios",
+          title: "Patrocínios",
+          description:
+            "Parcerias com empresas e comércios que acreditam no esporte como agente de transformação social.",
+          iconName: "building-2",
+        },
+        {
+          id: "voluntariado",
+          title: "Voluntariado",
+          description:
+            "Pessoas dispostas a somar com tempo, conhecimento e apoio organizacional em eventos e atividades.",
+          iconName: "hand-helping",
+        },
+      ],
+      ctaLabel: "Quero apoiar ou patrocinar pelo WhatsApp",
+      whatsappHref: `${WHATSAPP_BASE}?text=${encodeURIComponent(
+        "Olá! Tenho interesse em apoiar ou patrocinar o Projeto Social Sylvio Silva. Como podemos conversar?"
+      )}`,
+    },
+  },
+  contact: {
+    eyebrow: "Fale Conosco",
+    title: "Contato",
+    subtitle:
+      "Entre em contato diretamente com a coordenação do Projeto Social Sylvio Silva para matrículas, visitas, parcerias ou informações.",
+    whatsapp: {
+      label: "Canal Principal • WhatsApp",
+      display: "(31) 98854-6374",
+      href: WHATSAPP_BASE,
+      note: "Atendimento direto para matrículas, dúvidas, doações e parcerias.",
+    },
+    email: {
+      label: "E-mail",
+      display: "silviojose1981@hotmail.com",
+      href: "mailto:silviojose1981@hotmail.com",
+    },
+    instagram: {
+      label: "Instagram",
+      handle: "@projetosylviosilva",
+      href: "https://www.instagram.com/projetosylviosilva/",
+    },
+    address: {
+      label: "Endereço",
+      street: "Rua do Divino, 740",
+      neighborhoodCity: "São Benedito, Santa Luzia/MG",
+      mapsLabel: "Abrir no Google Maps",
+      mapsHref:
+        "https://www.google.com/maps/search/?api=1&query=Rua+do+Divino,+740,+S%C3%A3o+Benedito,+Santa+Luzia+-+MG",
+    },
+  },
+  footer: {
+    institutionalLine:
+      "Projeto Social Sylvio Silva Brazilian Jiu-Jitsu • Santa Luzia/MG",
+    cnpj: "CNPJ: 32.566.578/0001-04",
+    quickLinks: [
+      { label: "Início", href: "#inicio" },
+      { label: "O Projeto", href: "#projeto" },
+      { label: "Além do Tatame", href: "#alem-do-tatame" },
+      { label: "Equipe", href: "#equipe" },
+      { label: "Conquistas", href: "#conquistas" },
+      { label: "Galeria", href: "#galeria" },
+      { label: "Apoiar", href: "#apoiar" },
+      { label: "Contato", href: "#contato" },
     ],
   },
 };

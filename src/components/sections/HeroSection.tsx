@@ -68,7 +68,7 @@ export function HeroSection() {
             </Link>
 
             <Link
-              href="#contato"
+              href="#apoiar"
               className="inline-flex min-h-[48px] w-full items-center justify-center rounded-md border border-zinc-700 bg-zinc-900/70 px-6 py-3.5 text-sm font-semibold tracking-wider text-zinc-100 uppercase transition-colors hover:border-yellow-400/60 hover:text-yellow-400 sm:w-auto"
             >
               Quero Apoiar
